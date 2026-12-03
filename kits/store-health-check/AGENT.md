@@ -10,11 +10,11 @@ What this kit touches:
 
 ## How to run a step
 
-Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Cosmic app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
+Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Starstead app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
 
 ## Steps
 
-1. Get the status of every source. Tool: `data_status` in the Cosmic app. Terminal: `lifecycle status --format json`. With neither, call `query` with `SELECT source, status, max(finished_at) AS last_run FROM meta_sync_run GROUP BY source, status` and say that connection state could not be read. For each source note whether it is connected, when it last synced, and how the last sync ended.
+1. Get the status of every source. Tool: `data_status` in the Starstead app. Terminal: `lifecycle status --format json`. With neither, call `query` with `SELECT source, status, max(finished_at) AS last_run FROM meta_sync_run GROUP BY source, status` and say that connection state could not be read. For each source note whether it is connected, when it last synced, and how the last sync ended.
 2. In a terminal, also run `lifecycle doctor --format json`. It tests each key against its platform and prints a next step for any that fails. In the app, rely on the last result `data_status` gives.
 3. Call `reconcile`. Terminal: `lifecycle reconcile --format json`. Keep every check's name, status and detail line. The detail line carries the real figures and the tolerance in use, so quote from it and do not restate tolerances from memory.
 4. Put each check into owner words, using this table.

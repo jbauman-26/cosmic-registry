@@ -10,11 +10,11 @@ What this kit touches:
 
 ## How to run a step
 
-Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Cosmic app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing. Do not get around a missing tool with a browser, a script or a direct API call.
+Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Starstead app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing. Do not get around a missing tool with a browser, a script or a direct API call.
 
 ## Steps
 
-1. Ask the owner four things: the store's web address, the name of the Facebook Page the ads run from, the product or collection to advertise, and a spend limit for this job. In the Cosmic app the creative budget in Settings is the limit, and the creative tools refuse to run until one is set. Without a limit, do the reading and the concepts, then stop before step 7.
+1. Ask the owner four things: the store's web address, the name of the Facebook Page the ads run from, the product or collection to advertise, and a spend limit for this job. In the Starstead app the creative budget in Settings is the limit, and the creative tools refuse to run until one is set. Without a limit, do the reading and the concepts, then stop before step 7.
 2. Find out which providers have a key. Terminal: `lifecycle tools providers --format json`. In the app, check whether `generate_image` is in your tool list. Never print, ask for, or paste a key. If no image provider is connected, tell the owner how to add one and carry on through step 6.
 3. Read the site with whatever page-reading tool you have: the home page, the page for each product in scope, and the about page. Write down product names, prices as shown, stated benefits, offers, guarantees, and proof printed on the page. Keep the page address beside every fact. From reviews, take themes only. Never copy a reviewer's name.
 4. Read the brand's running ads. State the cost before the call.
@@ -28,7 +28,7 @@ Each step names a tool first, then the terminal command that does the same job. 
 7. Plan the spend before the first image. For each chosen concept name the model ref, the number of images, and the price from the provider's own page with its address. Add the total and compare it with the limit. Example refs seen on 2026-11-24: `kie:gpt-image-2-text-to-image`, `kie:nano-banana-2`, `fal:fal-ai/nano-banana-pro/edit`. Ids and prices change, so confirm both on https://kie.ai/market or https://fal.ai/models. If you cannot find a price, say so and ask the owner before running that model. Wait for the owner to approve the plan.
 8. Generate one image at a time.
    - Before each call, print one line: the ref, the expected cost, the total so far, and what is left of the limit. If the call would pass the limit, stop and ask.
-   - Tool: `generate_image` in the Cosmic app. Terminal: `lifecycle tools run REF --input '{...}' --wait --out FILE`. Open provider refs are not in the `lifecycle mcp` server today. With no `generate_image` tool and no terminal, hand the owner the prompts and stop.
+   - Tool: `generate_image` in the Starstead app. Terminal: `lifecycle tools run REF --input '{...}' --wait --out FILE`. Open provider refs are not in the `lifecycle mcp` server today. With no `generate_image` tool and no terminal, hand the owner the prompts and stop.
    - Give the model the brand's real product photo as a reference when the model accepts one. A product the model invents is not the product.
    - Never start a job twice. If a wait times out, the job is still running and still billing: check it with `lifecycle tools get RUN`. If the provider gave no answer at the start, ask the owner to look in the provider's dashboard before you try again.
    - After each call, add a row to the ledger in the shape of `files/cost-ledger.md`: run id, ref, prompt, file, and the cost the provider reported. Kie reports credits. fal reports no cost, so write "not reported by fal" and the page price you used.

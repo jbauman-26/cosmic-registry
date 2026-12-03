@@ -10,11 +10,11 @@ What this kit touches:
 
 ## How to run a step
 
-Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Cosmic app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
+Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Starstead app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
 
 ## Steps
 
-1. Get each source's last sync. Tool: `data_status` in the Cosmic app. Terminal: `lifecycle status --format json`. With neither, call `query` with `SELECT source, max(finished_at) AS last_sync FROM meta_sync_run WHERE status <> 'failed' GROUP BY source`. That one query is the only custom SQL this kit allows.
+1. Get each source's last sync. Tool: `data_status` in the Starstead app. Terminal: `lifecycle status --format json`. With neither, call `query` with `SELECT source, max(finished_at) AS last_sync FROM meta_sync_run WHERE status <> 'failed' GROUP BY source`. That one query is the only custom SQL this kit allows.
 2. If a connected source was last synced more than 2 days ago, say so at the top of the summary. In the app, ask the owner to sync from the Connections screen, since an agent there cannot start a sync. In a terminal, run `lifecycle sync`, then start again from step 1.
 3. Call `reconcile`. Terminal: `lifecycle reconcile --format json`. Keep every check's name, status and detail line.
 4. Call `list_metrics`. Terminal: `lifecycle metrics list --format json`. Use only names it returns. Leave out any metric that needs a source that is not connected, and list it under "Not available".

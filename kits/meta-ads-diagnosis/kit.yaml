@@ -9,7 +9,7 @@ requires_cli: 0.14.0
 writes: nothing
 secrets:
   - name: META_ADS_TOKEN
-    description: A Meta system user token with ads_read only. Connect it with lifecycle connect meta --account ID --token-env META_ADS_TOKEN, or on the Connections screen of the Cosmic app.
+    description: A Meta system user token with ads_read only. Connect it with lifecycle connect meta --account ID --token-env META_ADS_TOKEN, or on the Connections screen of the Starstead app.
     required: true
 files:
   - files/diagnosis-report.md
