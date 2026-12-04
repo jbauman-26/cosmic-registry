@@ -23,7 +23,7 @@ index.json     generated catalog, read by the CLI
 - Every number a kit tells the agent to report must come from CLI output. Missing facts are written as [NEEDS NUMBER] or [NEEDS SOURCE].
 - Attributed revenue is called attributed revenue, every time.
 - No em or en dashes in any file.
-- Name each step's tool by its MCP name (`list_metrics`, `metric`, `query`, `reconcile`, `run_tool`) and give the terminal command second. Kits run in the Cosmic AI app for people who have no terminal.
+- Name each step's tool by its MCP name (`list_metrics`, `metric`, `query`, `reconcile`, `run_tool`) and give the terminal command second. Kits run in the Starstead AI app for people who have no terminal.
 - A paid provider call runs on the owner's own key, shows its cost first, stays inside a limit the owner set, and is never started twice.
 - A platform write waits for the owner's approval unless that connection is set to `Change without asking`.
 - Customer names, emails and addresses are never read or written.

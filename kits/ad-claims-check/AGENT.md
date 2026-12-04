@@ -10,7 +10,7 @@ What this kit touches:
 
 ## How to run a step
 
-Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Cosmic app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
+Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Starstead app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
 
 ## Steps
 

@@ -1,6 +1,6 @@
-# Cosmic Lifecycle kits
+# Starstead Lifecycle kits
 
-Runbooks an AI agent follows to work on a Shopify brand's numbers and ad creative with [Cosmic Lifecycle](https://github.com/jbauman-26/cosmic-lifecycle). They run inside the Cosmic AI Mac app and in coding agents such as Claude Code.
+Runbooks an AI agent follows to work on a Shopify brand's numbers and ad creative with [Starstead Lifecycle](https://github.com/jbauman-26/cosmic-lifecycle). They run inside the Starstead AI Mac app and in coding agents such as Claude Code.
 
 Hand a kit to your agent. It follows the steps, checks its own work against the Verify list at the end, and you review the result. No kit sends a message, and no kit changes a platform without the approval its page names. A kit that spends money does it on your own provider account and shows the cost before each call.
 
@@ -11,7 +11,7 @@ Hand a kit to your agent. It follows the steps, checks its own work against the 
 | --- | --- | --- | --- | --- |
 | [Ad claims against your source of truth](kits/ad-claims-check/README.md) | Sets what Meta says its ads produced beside what your source of truth recorded on the same days, and shows the gap without blaming either side. | meta | nothing | [Runbook](kits/ad-claims-check/AGENT.md) |
 | [Flow audit](kits/flow-audit/README.md) | Finds missing, silent and declining Klaviyo flows, with evidence for each finding. | klaviyo | nothing | [Runbook](kits/flow-audit/AGENT.md) |
-| [Packaging review](kits/packaging-review/README.md) | Sends a title, thumbnail idea, hook, script or post to Cosmic Cloud's packaging review and shows the verdict, the fixes and the rewrites. Pro and Agency. |  | Nothing. It shows the review in the conversation, and saves a copy on this computer only if the owner asks. | [Runbook](kits/packaging-review/AGENT.md) |
+| [Packaging review](kits/packaging-review/README.md) | Sends a title, thumbnail idea, hook, script or post to Starstead Cloud's packaging review and shows the verdict, the fixes and the rewrites. Pro and Agency. |  | Nothing. It shows the review in the conversation, and saves a copy on this computer only if the owner asks. | [Runbook](kits/packaging-review/AGENT.md) |
 | [Meta ads diagnosis](kits/meta-ads-diagnosis/README.md) | Reads a Meta ad account against the owner's funnel numbers, names the one constraint (leads, bookings, shows or closes), and writes a funnel diagnosis report with kill, keep and scale calls the owner approves. | meta | nothing | [Runbook](kits/meta-ads-diagnosis/AGENT.md) |
 | [Meta spend check](kits/meta-spend-check/README.md) | A weekly read-only look at Meta ad spend against Shopify net revenue, with Meta's own purchase claims kept apart and labeled. | shopify, meta | nothing | [Runbook](kits/meta-spend-check/AGENT.md) |
 | [Revenue per flow](kits/revenue-per-flow/README.md) | Ranks flows by attributed revenue per recipient and shows the share of Shopify revenue. | klaviyo, shopify | nothing | [Runbook](kits/revenue-per-flow/AGENT.md) |
@@ -26,11 +26,11 @@ Hand a kit to your agent. It follows the steps, checks its own work against the 
 
 ## How to use them
 
-In the Cosmic AI app, ask an agent for the job by name, such as "run the store health check".
+In the Starstead AI app, ask an agent for the job by name, such as "run the store health check".
 
 With the CLI:
 
-1. Install the CLI: see [Cosmic Lifecycle](https://github.com/jbauman-26/cosmic-lifecycle).
+1. Install the CLI: see [Starstead Lifecycle](https://github.com/jbauman-26/cosmic-lifecycle).
 2. `lifecycle kits list`, then `lifecycle kits add NAME`.
 3. Tell your agent: "Follow lifecycle-kits/NAME/AGENT.md."
 
@@ -40,6 +40,6 @@ The CLI downloads this repo on first use and refreshes it every 10 minutes, so k
 
 ## Help
 
-Questions and setups get shared in [Cosmic AI](https://store.jakebauman.io/community), the free community this comes from.
+Questions and setups get shared in [Starstead AI](https://store.jakebauman.io/community), the free community this comes from.
 
 MIT license.

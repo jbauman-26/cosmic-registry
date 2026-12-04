@@ -1,6 +1,6 @@
 # Meta spend check
 
-Once a week, sets what your Meta ad account spent beside what your Shopify store took in, and shows Meta's own purchase numbers in a separate, labeled block. In the Cosmic app, ask an agent to run the Meta spend check playbook. With the CLI, run `lifecycle kits add meta-spend-check` and ask your agent to follow `AGENT.md`.
+Once a week, sets what your Meta ad account spent beside what your Shopify store took in, and shows Meta's own purchase numbers in a separate, labeled block. In the Starstead app, ask an agent to run the Meta spend check playbook. With the CLI, run `lifecycle kits add meta-spend-check` and ask your agent to follow `AGENT.md`.
 
 - Reads: the daily totals already synced from Shopify and Meta Ads. Spend, impressions, clicks and Meta's attributed purchases by campaign. No customer names, emails or addresses, because none are stored.
 - Writes: nothing. It changes no campaign, budget or ad.

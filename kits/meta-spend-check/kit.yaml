@@ -9,7 +9,7 @@ requires_cli: 0.11.0
 writes: nothing
 secrets:
   - name: META_ADS_TOKEN
-    description: Meta system user token with ads_read only. Connect it with lifecycle connect meta --account ID --token-env META_ADS_TOKEN, or on the Connections screen of the Cosmic app.
+    description: Meta system user token with ads_read only. Connect it with lifecycle connect meta --account ID --token-env META_ADS_TOKEN, or on the Connections screen of the Starstead app.
     required: true
   - name: SHOPIFY_SECRET
     description: Client secret of the Shopify custom app with read_orders. See lifecycle docs setup.

@@ -10,11 +10,11 @@ What this kit touches:
 
 ## How to run a step
 
-Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Cosmic app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
+Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Starstead app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
 
 ## Steps
 
-1. Check the sources. Tool: `data_status` in the Cosmic app. Terminal: `lifecycle status --format json`. With neither, call `query` with `SELECT source, max(finished_at) AS last_sync FROM meta_sync_run WHERE status <> 'failed' GROUP BY source`. Shopify and Meta must both be connected and synced. If Meta is not connected, stop and tell the owner. If either was last synced more than 2 days ago, ask the owner to sync from the Connections screen, or run `lifecycle sync` in a terminal, before going on.
+1. Check the sources. Tool: `data_status` in the Starstead app. Terminal: `lifecycle status --format json`. With neither, call `query` with `SELECT source, max(finished_at) AS last_sync FROM meta_sync_run WHERE status <> 'failed' GROUP BY source`. Shopify and Meta must both be connected and synced. If Meta is not connected, stop and tell the owner. If either was last synced more than 2 days ago, ask the owner to sync from the Connections screen, or run `lifecycle sync` in a terminal, before going on.
 2. Call `reconcile`. Terminal: `lifecycle reconcile --format json`. If a check failed, name it to the owner before any number. No check compares Meta with another source, so say in the summary that Meta's spend is read from Meta and is not cross-checked.
 3. Call `list_metrics` and confirm these six names are there: `meta_ad_spend`, `shopify_net_revenue`, `shopify_orders`, `marketing_efficiency_ratio`, `meta_reported_roas`, `meta_attributed_purchases`. If the Meta ones are missing, the CLI is older than 0.11.0. Stop and say so.
 4. Call `metric` for each of the six with `days` set to 7, then 14, then 28. Terminal: `lifecycle metrics run NAME --days 7 --format json`. Keep each result's value, numerator, denominator, since date, notes and trust line. A result with status `no_data` is reported as missing, never as zero.

@@ -11,11 +11,11 @@ What this kit touches:
 
 ## How to run a step
 
-Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Cosmic app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
+Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Starstead app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing.
 
 ## Steps
 
-1. Check the sources. Tool: `data_status` in the Cosmic app. Terminal: `lifecycle status --format json`. Meta must be connected and synced within 2 days. If Meta is not connected, stop and tell the owner. If it is stale, ask the owner to sync from the Connections screen, or run `lifecycle sync`, before going on.
+1. Check the sources. Tool: `data_status` in the Starstead app. Terminal: `lifecycle status --format json`. Meta must be connected and synced within 2 days. If Meta is not connected, stop and tell the owner. If it is stale, ask the owner to sync from the Connections screen, or run `lifecycle sync`, before going on.
 2. Call `reconcile`. Terminal: `lifecycle reconcile --format json`. Name any failed check to the owner before any number.
 3. Call `list_metrics` and confirm `meta_ad_spend` is there. Call `metric` for `meta_ad_spend` with `days` set to 7 and then 28. Terminal: `lifecycle metrics run meta_ad_spend --days 7 --format json`. Keep each value, since date, notes and trust line. A `no_data` result is reported as missing, never as zero.
 4. Build the campaign table. Call `explore_schema` first and use only columns it lists for `fact_meta_ads_daily`. Then call `query` with this, putting in the since date the 7-day metric returned, and adding reach, leads or link clicks only if `explore_schema` lists them:

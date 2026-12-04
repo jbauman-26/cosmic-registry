@@ -10,11 +10,11 @@ What this kit touches:
 
 ## How to run a step
 
-Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Cosmic app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing. Do not get around a missing tool with a browser, a script or a direct API call.
+Each step names a tool first, then the terminal command that does the same job. Use the tool if it is in your tool list. The Starstead app and the `lifecycle mcp` server both provide them. Use the command only if you have a terminal. If you have neither, stop and tell the owner which tool is missing. Do not get around a missing tool with a browser, a script or a direct API call.
 
 ## Steps
 
-1. Ask the owner for the store's web address, the product, a length between 15 and 30 seconds, and a spend limit for this job. In the Cosmic app the creative budget in Settings is the limit, and the creative tools refuse to run until one is set. Without a limit, write the script, get it approved, and stop before step 7.
+1. Ask the owner for the store's web address, the product, a length between 15 and 30 seconds, and a spend limit for this job. In the Starstead app the creative budget in Settings is the limit, and the creative tools refuse to run until one is set. Without a limit, write the script, get it approved, and stop before step 7.
 2. Settle whose voice and whose face. A cloned voice is allowed only for the owner's own voice, or for a person whose written consent the owner says they hold. Otherwise use a stock voice from the provider. The presenter is a stock avatar from the provider, or a person who gave the owner written consent. Never a customer, a celebrity or a public figure. Write the owner's answers at the top of the script file.
 3. Find out which providers have a key. Terminal: `lifecycle tools providers --format json`. In the app, check your tool list for `generate_video`. Never print, ask for, or paste a key.
 4. Read the site with whatever page-reading tool you have: the product page, the home page, and the reviews shown on the product page. Write down the benefits, the price as shown, any offer or guarantee, and the themes that come up again and again in reviews, with a count of how many reviews you read. Keep the page address beside every fact. Never copy a reviewer's name, and never lift a review whole.
@@ -26,7 +26,7 @@ Each step names a tool first, then the terminal command that does the same job. 
    - ElevenLabs direct: only if your tool list has an ElevenLabs tool. The CLI has no ref for it.
    - Terminal form: `lifecycle tools run REF --input '{...}' --wait --out FILE`.
 9. Render the presenter, with the same cost line first.
-   - Tool: `generate_video` in the Cosmic app. Terminal: an avatar or lipsync model on fal by ref, or a video model on Kie. Ids seen on 2026-11-24: `fal:heygen/avatar-6/turbo/identity-to-video`, `fal:fal-ai/creatify/aurora`, `fal:veed/fabric-1.0`. Confirm the id, its inputs and its price before use.
+   - Tool: `generate_video` in the Starstead app. Terminal: an avatar or lipsync model on fal by ref, or a video model on Kie. Ids seen on 2026-11-24: `fal:heygen/avatar-6/turbo/identity-to-video`, `fal:fal-ai/creatify/aurora`, `fal:veed/fabric-1.0`. Confirm the id, its inputs and its price before use.
    - HeyGen direct: only if your tool list has a HeyGen tool. The CLI has no ref for it.
    - Open provider refs are not in the `lifecycle mcp` server today. With no `generate_video` tool and no terminal, hand the owner the approved script and the plan, and stop.
    - Never start a job twice. If a wait times out, the job is still running and still billing: check it with `lifecycle tools get RUN`. If the provider gave no answer at the start, ask the owner to look in the provider's dashboard before you try again.
