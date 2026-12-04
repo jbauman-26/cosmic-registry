@@ -9,7 +9,7 @@ requires_cli: 0.10.0
 writes: Nothing. It shows the review in the conversation, and saves a copy on this computer only if the owner asks.
 secrets:
   - name: COSMIC_CLOUD_TOKEN
-    description: A Starstead Cloud token for this workspace, made under Developers in Starstead Cloud. Needed only for the direct call in step 3; the Starstead MCP server already carries it.
+    description: A Starstead Cloud token for this workspace, made under Developers in Starstead Cloud. Needed only for the direct call in step 3; the Starstead Cloud (cosmic-cloud) MCP server already carries it.
     required: false
 files:
   - files/review-format.md

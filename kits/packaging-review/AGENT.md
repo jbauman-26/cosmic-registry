@@ -9,15 +9,15 @@ What this kit touches:
 
 ## How to run a step
 
-Use the Starstead MCP tool if it is in your tool list. Use the direct call in step 3 only if it is not. If you have neither, stop and tell the owner how to connect Starstead Cloud (Developers, then MCP, in Starstead Cloud).
+Use the Starstead Cloud (cosmic-cloud) MCP tool if it is in your tool list. Use the direct call in step 3 only if it is not. If you have neither, stop and tell the owner how to connect Starstead Cloud (Developers, then MCP, in Starstead Cloud).
 
 ## Steps
 
 1. Ask the owner for the draft if they have not given it: the exact text, or a short description of the thumbnail. Ask what it is (idea, title, thumbnail, hook, intro, script, outro, short, x_post, linkedin_post) and where it will run. If it sits under a title or beside a thumbnail, take those too as context.
-2. Call the tool `packaging_review` on the Starstead MCP server with `draft`, `asset`, `platform`, and `context` if you have it. Send the draft as written. Do not fix it first.
+2. Call the tool `packaging_review` on the Starstead Cloud (cosmic-cloud) MCP server with `draft`, `asset`, `platform`, and `context` if you have it. Send the draft as written. Do not fix it first.
 3. With no MCP tool, make one request: `POST https://cloud.cosmicai.tech/api/v1/skills/packaging/review` with the header `Authorization: Bearer $COSMIC_CLOUD_TOKEN` and a JSON body of the same fields. Never print, ask for or paste the token.
 4. Handle the answer:
-   - `402 pro_only`: tell the owner packaging review is part of Pro and Agency, and give them https://cosmicai.tech/pricing. Do not review the draft yourself instead.
+   - `402 pro_only`: tell the owner packaging review is part of Pro and Agency, and give them https://starstead.ai/pricing. Do not review the draft yourself instead.
    - `429 rate_limited`: say when they can try again, from `retry_after_seconds`.
    - `400 invalid_input`: fix the field it names and send once more.
    - Any other error: say the review could not run and try once more a minute later. Never retry more than once.
